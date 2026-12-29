@@ -1,0 +1,8 @@
+.tests
+doc/tags
+.repro
+*.log
+data
+.repro
+*mini-dev*
+/deps
